@@ -1,5 +1,8 @@
 package ATM;
 
+import java.io.File;
+import java.io.FileWriter;
+
 public class CuentaBanco {
     private double saldo;
     private final int nip;
@@ -9,6 +12,19 @@ public class CuentaBanco {
         this.nip=nip;
 
     }
+
+    public double getSaldo() {
+        return saldo;
+    }
+
+    public void setSaldo(double saldo) {
+        this.saldo = saldo;
+    }
+
+    public int getNip() {
+        return nip;
+    }
+
     public double depositar(double monto){
         if (monto>0){
             saldo+=monto;
@@ -29,5 +45,6 @@ public class CuentaBanco {
     public boolean verificarNip(int nipIngresado){
         return nipIngresado == this.nip;
     }
+
 
 }
